@@ -1,0 +1,8 @@
+t1=(1,1,2,3,4,5,6,6,"Nisha",True)
+print(t1)
+print(t1[2:8])
+print(t1[::-1])
+Occurrence=t1.count(6)
+print(Occurrence)
+t2=(50,)
+print(t2)
